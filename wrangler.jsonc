@@ -14,5 +14,8 @@
   // Only the blog subdomain. The root domain belongs to another Worker.
   "routes": [{ "pattern": "blog.shaiungar.me", "custom_domain": true }],
   "workers_dev": false,
-  "preview_urls": false
+  // Each preview build gets its own link: https://<preview>-blog.<subdomain>.workers.dev
+  "preview_urls": true,
+  // Needed for preview builds of other branches. Empty on purpose: assets stay at the top level.
+  "previews": {}
 }
