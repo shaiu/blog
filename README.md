@@ -32,7 +32,7 @@ The Git integration's settings live in the Cloudflare dashboard, on the `blog` W
 | Build command | `npm run build` |
 | Deploy command | `npx wrangler deploy` |
 | Root directory | `/` |
-| Enable Preview Builds (under Branch control) | Off. With it on, every other branch fails its check, because `wrangler.jsonc` has no `previews` block |
+| Enable Preview Builds (under Branch control) | On. Each other branch and pull request gets a preview link on workers.dev. It needs the `previews` block and `preview_urls: true` in `wrangler.jsonc`, and those must be on `main` first |
 
 The build takes its Node version from `.node-version`. It does not run `npm test`, so run that before you push.
 
