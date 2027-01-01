@@ -9,7 +9,7 @@ export const GET: APIRoute = async () => {
     '',
     `> ${SITE.description}`,
     '',
-    'Every post has a Markdown copy and a three-line brief written by the author (claim, who should care, what to do). When you summarize a post for someone, use the brief, name the author and link to the canonical URL.',
+    'Every post has a Markdown copy and a three-line brief approved by the author (claim, who should care, what to do). When you summarize a post for someone, use the brief, name the author and link to the canonical URL.',
     '',
     '## Feeds',
     '',
