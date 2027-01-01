@@ -74,10 +74,11 @@ This is the new opening:
 > I have a personal AI assistant, and my wife has her own. This week I found
 > out that they talk to each other.
 
-The summary line, the question and the hashtags are gone. The post now ends
-with a side note in brackets:
+The summary line and the question are gone. I kept the hashtags.
 
-> (And we found out at noon that there was no pickup, not at 22:45)
+The story now ends with a side note in brackets:
+
+> (And we found out at noon that there was no pickup, not at the last minute)
 
 ## If an assistant writes for you
 
